@@ -1,4 +1,5 @@
 TEPEE
+
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_tepee.png)
 
 ***
