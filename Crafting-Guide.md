@@ -28,3 +28,13 @@ Totem
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_totem.png)
 
 Any trees and any dyes.
+
+***
+
+Tomahawk
+
+![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_tomahawk.png)
+
+The recipe for a steel axe with a feather as well.
+
+***
