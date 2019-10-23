@@ -2,7 +2,7 @@ TEPEE
 
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_tepee.png)
 
-Buffalo hide and sticks.
+Buffalo skins and sticks.
 
 ***
 
@@ -51,6 +51,6 @@ TANNING RACK
 
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_tanner.png)
 
-8 Aspen trees and a rawhide.
+Aspen trees and a rawhide.
 
 ***
