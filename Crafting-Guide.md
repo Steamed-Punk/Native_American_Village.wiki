@@ -22,7 +22,7 @@ Aspen trees and black dye.
 
 ***
 
-Totem
+TOTEM POLE
 
 
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_totem.png)
@@ -31,7 +31,7 @@ Any trees and any dyes.
 
 ***
 
-Tomahawk
+TOMAHAWK
 
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_tomahawk.png)
 
@@ -39,18 +39,18 @@ The recipe for a steel axe with a feather as well.
 
 ***
 
-Stone Knife
+STONE KNIFE
 
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_knife.png)
 
-The recipe for a stone knife, needed to cut skins from tanning rack.
+A stick and a stone.
 
 ***
 
-Tanning Rack
+TANNING RACK
 
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_tanner.png)
 
-The recipe for a tanning rack, needed to transform rawhide into tanned hide and skins.
+8 Aspen trees and a rawhide.
 
 ***
