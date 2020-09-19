@@ -54,3 +54,11 @@ TANNING RACK
 Aspen trees and a rawhide.
 
 ***
+
+SCRAPER
+
+![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/crafting_scraper.png)
+
+A bone and a horn.
+
+***
